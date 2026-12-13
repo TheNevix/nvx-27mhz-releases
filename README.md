@@ -4,9 +4,15 @@
 
 NVX 27MHz Digimode is designed with its own operating philosophy, focusing on simplicity, automation, and flexibility for the 11-meter community.
 
-## Download
+## ⬇ [Download NVX 27MHz for Windows](https://github.com/TheNevix/nvx-27mhz-releases/releases/download/alpha-3.7/NVX-27MHz-Setup-alpha-3.7.exe)
 
-Go to [Releases](../../releases) and download the latest `NVX-27MHz-…-setup.exe`. Run it and follow the steps.
+**Version alpha-3.7** · about 12 MB
+
+1. Click the download link above.
+2. Open the downloaded file `NVX-27MHz-Setup-alpha-3.7.exe`.
+3. Follow the steps of the installer.
+
+Older versions: see [Releases](../../releases).
 
 ## System Requirements
 
