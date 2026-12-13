@@ -1,19 +1,22 @@
-# NVX 27MHz
+# NVX 27MHz Digimode
 
-FT8 for 27 MHz CB radio. / FT8 voor 27 MHz CB-radio.
+**Version alpha · by Nevix**
 
-## English
+NVX 27MHz Digimode is designed with its own operating philosophy, focusing on simplicity, automation, and flexibility for the 11-meter community.
 
-**Download:** go to [Releases](../../releases) and download the latest `setup.exe`.
+## Download
 
-- Windows only for now.
-- Windows SmartScreen may show a warning, because the installer is not signed. Click **More info** → **Run anyway**.
-- The source code will be published as open source later.
+Go to [Releases](../../releases) and download the latest `NVX-27MHz-…-setup.exe`. Run it and follow the steps.
 
-## Nederlands
+## System Requirements
 
-**Downloaden:** ga naar [Releases](../../releases) en download de nieuwste `setup.exe`.
+- **Operating System:** Windows 10 or Windows 11 (64-bit)
 
-- Voorlopig alleen voor Windows.
-- Windows SmartScreen kan een waarschuwing tonen, omdat het installatieprogramma niet ondertekend is. Klik op **Meer informatie** → **Toch uitvoeren**.
-- De broncode wordt later als open source gepubliceerd.
+> **Note (Windows notification):** Since this program comes from an independent developer, Windows SmartScreen may display a blue notification (*"Windows protected your PC"*).
+> In that case, click on **More info** and then select **Run anyway**.
+
+## Help & Contact
+
+Do you have a question, or is something not working? Please send an email to `nvx27mhz@gmail.com`.
+
+You can also use **🐞 Report a problem** at the top of the program: it prepares an e-mail with the information needed to look into the problem.
