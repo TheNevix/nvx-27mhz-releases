@@ -4,22 +4,55 @@
 
 NVX 27MHz Digimode is designed with its own operating philosophy, focusing on simplicity, automation, and flexibility for the 11-meter community.
 
-## ⬇ [Download NVX 27MHz for Windows](https://github.com/TheNevix/nvx-27mhz-releases/releases/download/alpha-3.9/NVX-27MHz-Setup-alpha-3.9.exe)
+# Download
 
-**Version alpha-3.9** · about 12 MB
+Click the link for your computer: the download starts right away.
 
-1. Click the download link above.
-2. Open the downloaded file `NVX-27MHz-Setup-alpha-3.9.exe`.
-3. Follow the steps of the installer.
+## 🪟 Windows → [Download for Windows](https://github.com/TheNevix/nvx-27mhz-releases/releases/download/alpha-3.9/NVX-27MHz-Setup-alpha-3.9.exe)
+
+Version alpha-3.9 · about 12 MB · Windows 10 or 11 (64-bit) · [how to install](#install-on-windows)
+
+## 🐧 Linux → [Download for Linux](https://github.com/TheNevix/nvx-27mhz-releases/releases/download/alpha-3.9/NVX-27MHz-Linux-alpha-3.9.zip)
+
+Version alpha-3.9 · about 17 MB · Ubuntu 22.04 or newer (64-bit) · [how to install](#install-on-linux)
 
 Older versions: see [Releases](../../releases).
 
-## System Requirements
+---
 
-- **Operating System:** Windows 10 or Windows 11 (64-bit)
+## Install on Windows
+
+1. [Download the Windows version](https://github.com/TheNevix/nvx-27mhz-releases/releases/download/alpha-3.9/NVX-27MHz-Setup-alpha-3.9.exe).
+2. Open the downloaded file `NVX-27MHz-Setup-alpha-3.9.exe`.
+3. Follow the steps of the installer.
 
 > **Note (Windows notification):** Since this program comes from an independent developer, Windows SmartScreen may display a blue notification (*"Windows protected your PC"*).
 > In that case, click on **More info** and then select **Run anyway**.
+
+## Install on Linux
+
+1. [Download the Linux version](https://github.com/TheNevix/nvx-27mhz-releases/releases/download/alpha-3.9/NVX-27MHz-Linux-alpha-3.9.zip) and extract the zip.
+2. Open the extracted folder, right-click an empty spot and choose **Open in Terminal**.
+3. Type this and press Enter (without `sudo`):
+
+   ```bash
+   bash install-linux.sh
+   ```
+
+   The script may ask for your password: to install the sound library or Hamlib (radio control), and to give you access to the USB port of your radio.
+4. If the script tells you to, **log out and back in once**. Otherwise the program cannot reach your radio.
+5. Start **NVX 27MHz** from the application menu.
+
+> **Radio not in the list?** On Linux the program uses the Hamlib that is on your PC. The one in Ubuntu 22.04 is too old for some newer radios, such as the Yaesu FT-710. If WSJT-X or WSJT-CB is installed, NVX 27MHz uses the newer Hamlib that comes with it.
+
+## Update
+
+Close the program and install the new version over the old one. Your settings and logbook are kept.
+
+## System Requirements
+
+- **Windows:** Windows 10 or Windows 11 (64-bit)
+- **Linux:** Ubuntu 22.04 or newer, or another Debian-based Linux of the same age, on a 64-bit Intel/AMD PC
 
 ## Help & Contact
 
