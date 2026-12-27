@@ -8,22 +8,24 @@ NVX 27MHz Digimode is designed with its own operating philosophy, focusing on si
 
 Click the link for your computer: the download starts right away.
 
-## 🪟 Windows → [Download for Windows](https://github.com/TheNevix/nvx-27mhz-releases/releases/download/alpha-3.9/NVX-27MHz-Setup-alpha-3.9.exe)
+## 🪟 Windows → [Download for Windows](https://github.com/TheNevix/nvx-27mhz-releases/releases/download/alpha-4.0/NVX-27MHz-Setup-alpha-4.0.exe)
 
-Version alpha-3.9 · about 12 MB · Windows 10 or 11 (64-bit) · [how to install](#install-on-windows)
+Version alpha-4.0 · about 12 MB · Windows 10 or 11 (64-bit) · [how to install](#install-on-windows)
 
-## 🐧 Linux → [Download for Linux](https://github.com/TheNevix/nvx-27mhz-releases/releases/download/alpha-3.9/NVX-27MHz-Linux-alpha-3.9.zip)
+## 🐧 Linux → [Download for Linux](https://github.com/TheNevix/nvx-27mhz-releases/releases/download/alpha-4.0/NVX-27MHz-Linux-alpha-4.0.zip)
 
-Version alpha-3.9 · about 17 MB · Ubuntu 22.04 or newer (64-bit) · [how to install](#install-on-linux)
+Version alpha-4.0 · about 17 MB · Ubuntu 22.04 or newer (64-bit) · [how to install](#install-on-linux)
 
 Older versions: see [Releases](../../releases).
+
+Testing reception with an SDR? There is a separate [SDR test version for Windows](https://github.com/TheNevix/nvx-27mhz-releases/releases/tag/alpha-4.0-sdr-test-5), only for testers.
 
 ---
 
 ## Install on Windows
 
-1. [Download the Windows version](https://github.com/TheNevix/nvx-27mhz-releases/releases/download/alpha-3.9/NVX-27MHz-Setup-alpha-3.9.exe).
-2. Open the downloaded file `NVX-27MHz-Setup-alpha-3.9.exe`.
+1. [Download the Windows version](https://github.com/TheNevix/nvx-27mhz-releases/releases/download/alpha-4.0/NVX-27MHz-Setup-alpha-4.0.exe).
+2. Open the downloaded file `NVX-27MHz-Setup-alpha-4.0.exe`.
 3. Follow the steps of the installer.
 
 > **Note (Windows notification):** Since this program comes from an independent developer, Windows SmartScreen may display a blue notification (*"Windows protected your PC"*).
@@ -31,7 +33,7 @@ Older versions: see [Releases](../../releases).
 
 ## Install on Linux
 
-1. [Download the Linux version](https://github.com/TheNevix/nvx-27mhz-releases/releases/download/alpha-3.9/NVX-27MHz-Linux-alpha-3.9.zip) and extract the zip.
+1. [Download the Linux version](https://github.com/TheNevix/nvx-27mhz-releases/releases/download/alpha-4.0/NVX-27MHz-Linux-alpha-4.0.zip) and extract the zip.
 2. Open the extracted folder, right-click an empty spot and choose **Open in Terminal**.
 3. Type this and press Enter (without `sudo`):
 
