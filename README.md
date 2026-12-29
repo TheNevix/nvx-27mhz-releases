@@ -18,7 +18,7 @@ Version alpha-4.0 · about 17 MB · Ubuntu 22.04 or newer (64-bit) · [how to in
 
 Older versions: see [Releases](../../releases).
 
-Testing reception with an SDR? There is a separate [SDR test version for Windows and Linux](https://github.com/TheNevix/nvx-27mhz-releases/releases/tag/alpha-4.0-sdr-test-6), only for testers.
+Testing reception with an SDR? There is a separate [SDR test version for Windows](https://github.com/TheNevix/nvx-27mhz-releases/releases/tag/alpha-4.0-sdr-test-5), only for testers.
 
 ---
 
